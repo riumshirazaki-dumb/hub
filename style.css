@@ -109,16 +109,16 @@ button.btn { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 .in .wish[data-id="mic"] .real { transition-delay: .5s; }
 .in .wish[data-id="phone"] .real { transition-delay: .75s; }
 .wish.got:hover .real, .wish.got:focus-visible .real { filter: drop-shadow(0 0 7px #f2c48a); }
-.bob { animation: bob 1.4s ease-in-out infinite alternate; }
+.real .bob { animation: bob 1.4s ease-in-out infinite alternate; }
 @keyframes bob { to { transform: translateY(3px); } }
-.notes path { animation: note 2.8s ease-in infinite; }
-.notes path:last-child { animation-delay: 1.4s; }
+.real .notes path { animation: note 2.8s ease-in infinite; }
+.real .notes path:last-child { animation-delay: 1.4s; }
 @keyframes note { 0% { opacity: 0; transform: translateY(12px); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(10px, -26px); } }
-.waves path { animation: wave 1.6s infinite; }
-.waves path:last-child { animation-delay: .3s; }
+.real .waves path { animation: wave 1.6s infinite; }
+.real .waves path:last-child { animation-delay: .3s; }
 @keyframes wave { 0%, 100% { opacity: 0; } 40% { opacity: 1; } }
-.led, .glow { animation: led 1.8s ease-in-out infinite alternate; }
-.glow { filter: blur(7px); }
+.real .led, .real .glow { animation: led 1.8s ease-in-out infinite alternate; }
+.real .glow { filter: blur(7px); }
 @keyframes led { from { opacity: .3; } to { opacity: .85; } }
 
 .project { scroll-margin-top: 40px; }
