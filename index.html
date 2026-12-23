@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RiumHub</title>
+  <meta name="description" content="Rium: videos, a webnovel, a game in the making, and the setup behind it.">
+  <meta name="theme-color" content="#20203b">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16"/></svg></button>
+  <div class="shade"></div>
+  <nav class="sidebar" id="sidebar" aria-label="Pages">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="youtube.html">YouTube</a>
+    <a href="novel.html">The novel</a>
+    <a href="game.html">The game</a>
+    <a href="portfolio.html">Portfolio</a>
+  </nav>
+
+<main>
+
+<div class="story" data-now="hello">
+  <div class="stage"><div class="screen">
+
+    <img class="pose on" data-pose="hello" src="clips/hello.jpg" alt="Rium asleep with a bubble, then waking up and waving">
+    <img class="pose" data-pose="videos" src="clips/videos.jpg" alt="Rium holding up a video and grinning, then his glasses flash">
+    <img class="pose" data-pose="novel" src="clips/novel.jpg" alt="Rium reading a red book under an eclipse, hiding behind it, then looking up as his eyes flash violet">
+    <img class="pose" data-pose="game" src="clips/game.jpg" alt="Rium asleep on a cloud until the sun pokes him awake">
+    <img class="pose" data-pose="wishlist" src="clips/wishlist.jpg" alt="Rium smugly pointing his thumb at a wishlist board beside him">
+  </div></div>
+  <div class="chapters">
+    <section id="hello" class="chapter" data-scene="hello">
+      <div><h1>Hi, I'm Rium.</h1><p class="lead">Creator. Builder. Dreamer.</p><p>I'm building my own creative journey from scratch: learning, creating content, upgrading my setup, and slowly turning ideas into reality.</p><div class="btns"><a class="btn" href="#meet">Meet me</a></div></div>
+    </section>
+    <section id="meet" class="chapter" data-scene="videos">
+      <div><h2>I make videos.</h2><p>Mostly me working through a giant game backlog and getting a little better each day.</p><div class="btns"><a class="btn" href="youtube.html">Visit my corner</a></div></div>
+    </section>
+    <section class="chapter" data-scene="novel">
+      <div><h2>I write.</h2><p>My webnovel is called My First Apocalypse Is Not Going Smoothly! The title is accurate.</p><div class="btns"><a class="btn" href="novel.html">Open the novel</a></div></div>
+    </section>
+    <section class="chapter" data-scene="game">
+      <div><h2>I'm making a game.</h2><p>It's about staying asleep while everything, including the sun, tries to wake me up.</p><div class="btns"><a class="btn" href="game.html">Open the game</a></div></div>
+    </section>
+    <section class="chapter" data-scene="wishlist">
+      <div><h2>And this is my wishlist.</h2><p>Get a load of this thing. Everything dashed is something I'm still saving up for.</p><div class="btns"><a class="btn" href="wishlist.html">Open the wishlist</a></div></div>
+    </section>
+  </div>
+</div>
+<section class="wrap closing"><h2>Better content. Better skills. Better discipline.</h2><p class="lead">My goal is simple: improve every day. Everything here is a step toward that future.</p></section>
+</main>
+
+  <footer>RiumHub, built by Rium.</footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

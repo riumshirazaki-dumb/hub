@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sleepy Rium Fights Back</title>
+  <meta name="description" content="A cozy mobile game about staying asleep, made by Rium.">
+  <meta name="theme-color" content="#c9b8ee">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dream-page">
+  <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16"/></svg></button>
+  <div class="shade"></div>
+  <nav class="sidebar" id="sidebar" aria-label="Pages">
+    <a href="index.html">Home</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="youtube.html">YouTube</a>
+    <a href="novel.html">The novel</a>
+    <a href="game.html" aria-current="page">The game</a>
+    <a href="portfolio.html">Portfolio</a>
+  </nav>
+
+<main>
+
+<header class="wrap dream">
+  <div class="puff"><video class="clip" src="clips/game.mp4" poster="clips/game.jpg" muted loop playsinline preload="none" aria-label="Rium asleep on a cloud until the sun pokes him awake"></video></div>
+  <div>
+    <h1>Sleepy Rium Fights Back</h1>
+    <p class="lead">A mobile game about refusing to wake up. In development.</p>
+    <div class="btns"><a class="btn" href="#nap">Try a tiny nap</a></div>
+  </div>
+</header>
+<section class="wrap block">
+  <h2>How the night goes</h2>
+  <ol class="night">
+    <li><svg viewBox="0 0 80 60" aria-hidden="true"><path d="M6 14v38M6 40h68v12" stroke="#8a5a3c" stroke-width="7" stroke-linecap="round" fill="none"/><rect x="12" y="25" width="22" height="13" rx="6" fill="#fff"/><path d="M30 38c0-14 40-14 44 0Z" fill="#7f86d8"/></svg><h3>Sink</h3><p>Rium falls into bed, through the mattress, and into a mirror-world dream.</p></li>
+    <li><svg viewBox="0 0 80 60" aria-hidden="true"><circle cx="40" cy="33" r="19" fill="#fff" stroke="#ef8fa6" stroke-width="6"/><path d="M40 22v12l8 5" stroke="#5b4672" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M22 12l-7 7M58 12l7 7" stroke="#ef8fa6" stroke-width="7" stroke-linecap="round"/></svg><h3>Dodge</h3><p>Everything out there wants them awake. Everything out there is rude.</p></li>
+    <li><svg viewBox="0 0 80 60" aria-hidden="true"><path d="M40 2l6 12 13-5-4 13 14 5-13 6 6 13-14-3-2 14-9-11-11 9 0-14-14 1 8-12-12-8 14-3-3-14 12 7Z" fill="#ffd27a"/><circle cx="33" cy="28" r="2.500" fill="#8a5a3c"/><circle cx="46" cy="28" r="2.500" fill="#8a5a3c"/><path d="M34 37q6-5 12 0" stroke="#8a5a3c" stroke-width="3" fill="none" stroke-linecap="round"/></svg><h3>Chaos</h3><p>It starts cozy. It does not stay cozy.</p></li>
+  </ol>
+</section>
+<section class="wrap block" id="nap">
+  <h2>A tiny nap</h2>
+  <p>This is a toy, not the real game. Tap things before they reach Rium.</p>
+  <div class="nap" id="nap-field">
+    <svg class="sleeper" viewBox="60 60 380 220" aria-hidden="true"><g transform="rotate(-3 250 220)"><rect x="70" y="128" width="26" height="142" rx="12" fill="#6f452c"/><rect x="400" y="180" width="22" height="90" rx="10" fill="#6f452c"/><rect x="86" y="220" width="326" height="36" rx="10" fill="#94603f"/><rect x="98" y="172" width="104" height="54" rx="24" fill="#fff"/><g transform="translate(166 158) rotate(-62) scale(.72)"><path d="M-65 8C-74-52-40-84 2-84S76-50 67 10C67 22 62 32 54 42 53 34 50 28 45 24H-43C-48 28-51 34-52 42-60 32-65 22-65 8Z" fill="#c4c2dc"/>
+<path d="M-50-10C-52 34-30 62 0 62S52 34 50-10C46-44-46-44-50-10Z" fill="#f6dccb"/>
+<path d="M-31 11q11 9 22 1M10 12q11 8 22-1" fill="none" stroke="#4b2f22" stroke-width="4" stroke-linecap="round"/>
+<path d="M-28 13a8.500 9 0 0 0 16 1ZM13 14a8.500 9 0 0 0 16-1Z" fill="#94603f"/>
+<g fill="#ffffff1f" stroke="#33324a" stroke-width="3"><rect x="-41" y="4" width="35" height="27" rx="12"/><rect x="6" y="4" width="35" height="27" rx="12"/><path d="M-6 15q6-4 12 0" fill="none"/></g>
+<circle cx="30" cy="38" r="2" fill="#5b3a2b"/><path d="M-5 46q5 3 10 0" fill="none" stroke="#a5624f" stroke-width="2.600" stroke-linecap="round"/>
+<path d="M-66 14C-80-50-44-92 4-90 54-90 82-50 67 16 62 4 58-8 55-20 53-8 49 0 43 6 43-8 39-20 33-30 29-14 21-4 9 4 11-10 9-22 4-32-3-14-14-2-29 6-26-6-27-16-31-26-37-12-43-2-52 4-54-4-55-10-55-16-60-6-63 4-66 14Z" fill="#f5f4fd" stroke="#f5f4fd" stroke-width="1.500" stroke-linejoin="round"/>
+<path d="M2-90C-6-104 6-112 16-106 8-104 8-96 12-89Z" fill="#f5f4fd"/></g><path d="M188 226c0-62 60-66 110-60 60 6 112 14 112 60v14H188Z" fill="#7f86d8"/><path d="M188 226c0-62 60-66 82-62-20 14-26 44-24 76h-58Z" fill="#c9b8ee"/></g></svg>
+    <div class="nap-panel" id="nap-panel"><p id="nap-text" aria-live="polite">Rium is asleep. Keep it that way.</p><button class="btn" type="button" id="nap-go">Start the nap</button></div>
+    <p class="nap-score" id="nap-score" hidden></p>
+  </div>
+</section>
+</main>
+
+  <footer>RiumHub, built by Rium.</footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

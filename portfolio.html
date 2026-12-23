@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | RiumHub</title>
+  <meta name="description" content="Things Rium is making: a webnovel, a mobile game and a VTuber character.">
+  <meta name="theme-color" content="#20203b">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16"/></svg></button>
+  <div class="shade"></div>
+  <nav class="sidebar" id="sidebar" aria-label="Pages">
+    <a href="index.html">Home</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="youtube.html">YouTube</a>
+    <a href="novel.html">The novel</a>
+    <a href="game.html">The game</a>
+    <a href="portfolio.html" aria-current="page">Portfolio</a>
+  </nav>
+
+<main>
+
+<header class="wrap top">
+  <h1>Portfolio</h1>
+  <p class="lead">Things I'm making, finished or not. Each one has its own little world.</p>
+</header>
+<section class="wrap doors">
+  <a class="door d-novel" href="novel.html"><video class="clip" src="clips/novel.mp4" poster="clips/novel.jpg" muted loop playsinline preload="none" aria-label="Rium reading a red book under an eclipse, hiding behind it, then looking up as his eyes flash violet"></video><span><strong>My First Apocalypse Is Not Going Smoothly!</strong>A webnovel, being written</span></a>
+  <a class="door d-game" href="game.html"><video class="clip" src="clips/game.mp4" poster="clips/game.jpg" muted loop playsinline preload="none" aria-label="Rium asleep on a cloud until the sun pokes him awake"></video><span><strong>Sleepy Rium Fights Back</strong>A mobile game, in development</span></a>
+</section>
+<section class="wrap project" id="character">
+  <div class="art"><video class="clip" src="clips/hello.mp4" poster="clips/hello.jpg" muted loop playsinline preload="none" aria-label="Rium asleep with a bubble, then waking up and waving"></video></div>
+  <div><h2>Rium Shirazaki</h2><p>My own character, and who I am on stream. Calm on the outside, a lot going on inside, and usually about five minutes from a nap.</p><div class="btns" style="margin-top:20px"><a class="btn" href="youtube.html">Visit my corner</a></div></div>
+</section>
+<section class="wrap block" id="wins" hidden>
+  <h2>Achievements</h2>
+  <ul class="plain"></ul>
+</section>
+</main>
+
+  <footer>RiumHub, built by Rium.</footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

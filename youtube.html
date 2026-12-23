@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouTube | RiumHub</title>
+  <meta name="description" content="Welcome to Rium's corner: streams, videos and a very long game backlog.">
+  <meta name="theme-color" content="#3a2d55">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="corner-page">
+  <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16"/></svg></button>
+  <div class="shade"></div>
+  <nav class="sidebar" id="sidebar" aria-label="Pages">
+    <a href="index.html">Home</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="youtube.html" aria-current="page">YouTube</a>
+    <a href="novel.html">The novel</a>
+    <a href="game.html">The game</a>
+    <a href="portfolio.html">Portfolio</a>
+  </nav>
+
+<main>
+
+<header class="wrap corner">
+  <div>
+    <h1>Welcome to my corner.</h1>
+    <p class="lead">I'm pretty average at most things. I mostly play through a giant game backlog and try to get a little better each day.</p>
+    <div class="btns"><a class="btn" id="main-channel" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+  </div>
+  <button class="streamer" id="poke" type="button" aria-label="Poke Rium">
+    <video class="clip" src="clips/videos.mp4" poster="clips/videos.jpg" muted loop playsinline preload="none" aria-label="Rium holding up a video and grinning, then his glasses flash"></video>
+    <span class="says" id="says" aria-live="polite">Psst. You can poke me.</span>
+  </button>
+</header>
+<section class="wrap block">
+  <h2>In the backlog right now</h2>
+  <ul class="carts" id="playing"></ul>
+</section>
+<section class="wrap block">
+  <h2>Streams and videos</h2>
+  <div class="videos" id="videos"></div>
+</section>
+<section class="wrap block">
+  <h2>My channels</h2>
+  <div class="channels" id="channels"></div>
+</section>
+<section class="wrap block why">
+  <h2>Why I Create</h2>
+  <p class="lead">This isn't just content. It's a journey of growth. From small beginnings to something meaningful. Every video is a step forward.</p>
+</section>
+</main>
+
+  <footer>RiumHub, built by Rium.</footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
