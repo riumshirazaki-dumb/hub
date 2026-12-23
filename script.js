@@ -371,6 +371,76 @@
     });
   }
 
+  /* ---------- Quiz ---------- */
+  const quiz = $("#quiz");
+  if (quiz) {
+    const Q = SITE.quiz, who = key => SITE.novel.cast.find(c => c.art === `cards/${key}.jpg`);
+    const glow = c => quiz.style.setProperty("--c", c);
+    const friend = document.body.dataset.result;                 // the page a shared result opens on
+    let points, last, heading;
+
+    const show = (...kids) => {
+      const step = make("div", { className: "quiz-step" }, ...kids);
+      quiz.replaceChildren(make("div", { className: "glow" }), step);
+      heading = $("h1, h2", step);
+      return step;
+    };
+    const settle = () => {                                       // move focus and the view to the new step
+      heading.tabIndex = -1; heading.focus({ preventScroll: true });
+      if (quiz.getBoundingClientRect().top < 0) quiz.scrollIntoView();
+    };
+    const button = (text, act, cls = "btn") => {
+      const b = make("button", { type: "button", className: cls, textContent: text });
+      b.addEventListener("click", act);
+      return b;
+    };
+    const ask = i => {
+      const { ask: text, answers } = Q.questions[i];
+      glow("#e8763a");
+      show(make("p", { className: "hint", textContent: `Question ${i + 1} of ${Q.questions.length}` }),
+        make("h2", { textContent: text }),
+        make("div", { className: "answers" }, ...answers.map(([label, first, second]) => button(label, () => {
+          points[first] = (points[first] || 0) + 3; points[second] = (points[second] || 0) + 1;
+          last.unshift(first);
+          if (i + 1 < Q.questions.length) { ask(i + 1); settle(); } else finish();
+        }, "answer"))));
+    };
+    const start = () => { points = {}; last = []; ask(0); settle(); };
+    const finish = () => {
+      const top = Math.max(...Object.values(points));
+      result(last.find(k => points[k] === top), false); settle();   // a tie goes to the latest answer
+    };
+    const result = (key, shared) => {
+      const c = who(key);
+      glow(c.color);
+      const img = make("img", { src: c.art, alt: "" });
+      const note = make("p", { className: "hint" });
+      note.setAttribute("aria-live", "polite");
+      const url = new URL(`you-${key}.html`, location.href).href;
+      const share = async () => {
+        const text = `I got ${c.name}. Which character are you?`;
+        try {
+          if (navigator.share && matchMedia("(pointer: coarse)").matches) { await navigator.share({ title: document.title, text, url }); return; }
+          await navigator.clipboard.writeText(`${text} ${url}`);
+          note.textContent = "Copied. Paste it anywhere.";
+        } catch (e) { if (e.name !== "AbortError") note.textContent = url; }
+      };
+      const step = show(img, make("div", { className: "quiz-text" },
+        make("p", { className: "hint", textContent: shared ? "Someone sent you this. They got" : "You are" }),
+        make(shared ? "h1" : "h2", { textContent: c.name }),
+        make("p", { className: "role", textContent: c.role }),
+        make("p", { textContent: Q.results[key] }),
+        make("div", { className: "btns" }, ...(shared
+          ? [make("a", { className: "btn", href: "quiz.html", textContent: "Which one are you?" })]
+          : [button("Share your result", share), button("Take it again", start, "btn quiet")]),
+          make("a", { className: "btn quiet", href: "novel.html#select", textContent: "Meet everyone" })),
+        note));
+      step.classList.add("quiz-result");
+    };
+    if (friend) result(friend, true);
+    else $("#quiz-go").addEventListener("click", start);
+  }
+
   /* ---------- Game page: the tiny nap ---------- */
   const field = $("#nap-field");
   if (field) {

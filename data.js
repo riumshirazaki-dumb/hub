@@ -109,6 +109,56 @@ const SITE = {
     lastWord: "But I'll be damned, the sky had cracks.",
   },
 
+  // "Which character are you?" In each answer, the first name gets 3 points and the second gets 1.
+  // The names are the picture names in the cards folder.
+  quiz: {
+    questions: [
+      { ask: "The dogs outside have been howling since five in the morning. You:", answers: [
+        ["Notice. Worry. Tell nobody.", "rian", "seris"],
+        ["Put your headphones on. Problem solved.", "sael", "aeryn"],
+        ["Howl back. They respect it.", "phainon", "arven"],
+        ["Smile. You packed for this in March.", "tavion", "torrik"],
+        ["Have breakfast. Then a second one, in case.", "kaien", "kysera"] ] },
+      { ask: "The sky turns a colour it shouldn't be. Your first words:", answers: [
+        ["\"Ooh. Shiny.\"", "kysera", "kaien"],
+        ["\"I've read about this somewhere.\"", "lysira", "seris"],
+        ["\"That's three things wrong today. I'm writing them down.\"", "seris", "tavion"],
+        ["\"Wow. They really spent money on this one.\"", "arven", "sael"],
+        ["Nothing. You saw it ten minutes ago.", "aeryn", "rian"] ] },
+      { ask: "Something is banging on the classroom door. You:", answers: [
+        ["Stand in front of it. It's not getting in.", "kaien", "torrik"],
+        ["\"Everyone behind me. NOW.\"", "torrik", "lysira"],
+        ["Punch it. But name the punch first.", "phainon", "tavion"],
+        ["Look for the other way out.", "seris", "aeryn"],
+        ["\"Who is it?\" In a very polite voice.", "arven", "rian"] ] },
+      { ask: "Quick, grab something to defend yourself with:", answers: [
+        ["The heaviest history book in the room.", "lysira", "rian"],
+        ["Craft scissors and a lot of confidence.", "kysera", "arven"],
+        ["A whistle. That's all you've ever needed.", "torrik", "phainon"],
+        ["Something you built. It might explode.", "tavion", "kysera"],
+        ["Distance.", "aeryn", "sael"] ] },
+      { ask: "Your friend went to the washroom ages ago and still isn't back. You:", answers: [
+        ["You are the friend.", "sael", "kaien"],
+        ["Overthink it for ten minutes, then go.", "rian", "torrik"],
+        ["Worry about their stomach. Out loud. In front of everyone.", "kaien", "kysera"],
+        ["Run there. Announce that you're running there.", "phainon", "lysira"],
+        ["Slide a note under the door. It says \"ok?\"", "aeryn", "seris"] ] },
+    ],
+    results: {
+      rian: "You had a bad feeling about this hours ago. You didn't mention it, because what if you were wrong? You were not wrong.",
+      sael: "Loud about small things, quiet about big ones. You insult your friends every day and you'd be the first one through the door for them.",
+      seris: "You'd rather be reading. You've also already spotted three problems and put them in order.",
+      kaien: "You'd feed everyone in the room, then stand in the doorway so nothing gets past you.",
+      arven: "Nobody can tell when you're joking. You've noticed. You like it that way.",
+      lysira: "You know the story behind everything, and you stay calm when nobody else does. You also lose your own sentences halfway throu",
+      torrik: "You shout because you care. Nobody gets left behind, and nobody gets to argue about it.",
+      aeryn: "You've said four words today. Three of them were necessary.",
+      phainon: "You have never entered a room quietly. Everything you do has a name, and everyone within two streets knows it.",
+      kysera: "When you're nervous, you make a pun. When you're really nervous, you make four.",
+      tavion: "You've been ready for the end of the world for years. You're a little too happy that it's here.",
+    },
+  },
+
   // Add milestones as lines of text. The section stays hidden while this is empty.
   // Example: "Reached 100 subscribers",
   achievements: [
